@@ -1,57 +1,51 @@
-# What Makes a Violin Sound Like a Violin?
+# Music Explorations
 
-This project is a focused Streamlit app about violin timbre.
+This repository is a collection of small computational music experiments built in Streamlit.
 
-It centers on one question:
+Right now it contains two focused violin projects:
 
-Why does a violin playing A4 sound different from a pure sine wave, a trumpet, or a synth playing the same pitch?
+- `violin-timbre-lab/`: an interactive explainer about why a violin note sounds different from a pure tone, with harmonic controls, spectrum views, and a Fourier build visualization.
+- `violin-phase/`: a Reich-inspired phase piece playground where two synthetic violin lines repeat the same motif and gradually drift apart in time.
 
-The answer is harmonic content. A played violin note contains a fundamental frequency plus a distinctive stack of overtones. This app lets you shape that overtone profile and then reuse it inside a looping violin phase piece.
+## Repository layout
 
-## What the app does
+- `violin-timbre-lab/`: standalone app, sample asset, and project README
+- `violin-phase/`: standalone app, generated notation references, and project README
+- `archive/`: older experiments and legacy artifacts kept out of the main apps
 
-- Compare a pure tone against a violin-like synthesized tone at the same pitch
-- Adjust the relative strength of the first several harmonics
-- View the waveform and spectrum created by that harmonic fingerprint
-- Build a looping phase piece using the same violin timbre
-- See a score-style note view and a pitch timeline for the loop
+## How to run the projects
 
-## Project structure
+Each project keeps its own `requirements.txt` so it can be installed and run independently.
 
-- `app.py`: main Streamlit app
-- `requirements.txt`: minimal Python dependencies
-- `composition.ly`, `composition.pdf`, `composition.midi`: earlier notation artifacts kept as references
-- `harmonics.py`: older experiment, not the main app
-
-## Run locally
-
-1. Create and activate a virtual environment if you do not already have one.
-2. Install dependencies:
+### Violin Timbre Lab
 
 ```bash
+cd violin-timbre-lab
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-3. Start the app:
-
-```bash
 streamlit run app.py
 ```
 
-4. Open the local URL shown by Streamlit, usually:
+### Violin Phase
 
-```text
-http://localhost:8501
+```bash
+cd violin-phase
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
 ```
 
-## Suggested framing for the accompanying article
+## Notes on project boundaries
 
-The app is designed to support a story like this:
+- Dependencies stay per project for now. The dependency set is still small, but separate files make each app easier to lift out, publish, or evolve independently.
+- `archive/upload_harmonic_analyzer.py` is preserved as an older upload-analysis experiment rather than folded into the main apps. That keeps the teaching flow cleaner while still saving the exploratory work.
+- Generated notation outputs are kept intentionally under `violin-phase/assets/generated/` as reference material, not as runtime requirements.
 
-- Start with one note, such as A4 at 440 Hz
-- Show that pitch alone does not determine instrument identity
-- Introduce harmonics as integer multiples of the fundamental
-- Compare a smooth pure tone with a richer bowed-string waveform
-- Reuse that harmonic fingerprint inside a short looping composition
+## Medium article mapping
 
-That makes the project both an explainer and a playable demo.
+- `violin-timbre-lab` maps naturally to an article about harmonics, overtones, spectrum, and Fourier synthesis.
+- `violin-phase` maps naturally to a companion article about motifs, cycles, phase drift, and Reich-style process music.
+
+Screenshots or GIFs can be added later if you want the GitHub landing page to feel more polished.
