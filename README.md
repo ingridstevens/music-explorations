@@ -11,7 +11,6 @@ Right now it contains two focused violin projects:
 
 - `violin-timbre-lab/`: standalone app, sample asset, and project README
 - `violin-phase/`: standalone app, generated notation references, and project README
-- `archive/`: older experiments and legacy artifacts kept out of the main apps
 
 ## How to run the projects
 
@@ -40,12 +39,6 @@ streamlit run app.py
 ## Notes on project boundaries
 
 - Dependencies stay per project for now. The dependency set is still small, but separate files make each app easier to lift out, publish, or evolve independently.
-- `archive/upload_harmonic_analyzer.py` is preserved as an older upload-analysis experiment rather than folded into the main apps. That keeps the teaching flow cleaner while still saving the exploratory work.
 - Generated notation outputs are kept intentionally under `violin-phase/assets/generated/` as reference material, not as runtime requirements.
-
-## Medium article mapping
-
-- `violin-timbre-lab` maps naturally to an article about harmonics, overtones, spectrum, and Fourier synthesis.
-- `violin-phase` maps naturally to a companion article about motifs, cycles, phase drift, and Reich-style process music.
 
 Screenshots or GIFs can be added later if you want the GitHub landing page to feel more polished.

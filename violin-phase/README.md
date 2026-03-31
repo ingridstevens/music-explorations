@@ -32,7 +32,3 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-## Suggested article angle
-
-This project pairs well with a Medium article about process music, phasing, and how tiny timing offsets create new rhythmic patterns without changing the notes themselves.

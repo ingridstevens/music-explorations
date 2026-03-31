@@ -24,8 +24,6 @@ The app answers that question as a guided story:
 - No Reich/process-music language
 - No upload workflow in the main UI
 
-An older upload-based analysis experiment is preserved at [`../archive/upload_harmonic_analyzer.py`](/Users/ingrid/Developer/music-explorations/archive/upload_harmonic_analyzer.py), but it stays out of the primary app so the teaching flow remains focused.
-
 ## Run locally
 
 ```bash
@@ -34,7 +32,3 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-## Suggested article angle
-
-This project pairs well with a Medium article about how instrument identity emerges from harmonic structure rather than pitch alone.

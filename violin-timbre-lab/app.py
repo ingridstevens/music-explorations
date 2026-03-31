@@ -395,9 +395,7 @@ def main() -> None:
     with build_b:
         st.pyplot(draw_partial_contribution_heatmap(root_frequency, profile, fourier_limit))
 
-    st.caption(
-        "Upload-based profile extraction is intentionally not part of the main app yet. The repo keeps that idea archived until it can be rebuilt as a polished teaching feature."
-    )
+    st.caption("Upload-based profile extraction is intentionally not part of the main app yet.")
 
 
 if __name__ == "__main__":
